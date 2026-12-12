@@ -27,11 +27,11 @@ A person has one account and may hold multiple verified university memberships. 
 | Role | Can do | Limits |
 | --- | --- | --- |
 | Student | Join enrolled spaces, chat, share files and links, ask and answer questions, mark own questions resolved, save items and report concerns | Cannot publish official material or confirm an answer on behalf of staff |
-| Teaching assistant (TA) | Use student features, review unanswered questions, confirm replies and organize discussions in assigned sections | Appointment expires with the assignment. No roster changes or official deadline edits |
+| Student serving as a teaching assistant (TA) | Use student features, review unanswered questions, confirm replies and organize discussions in assigned sections | Appointment expires with the assignment. No roster changes or official deadline edits |
 | Professor or instructor | Publish announcements, materials and events, correct confirmations, appoint or remove eligible TAs and moderate course content | Authority stays within assigned courses |
 | University coordinator | Verify affiliations, manage course rosters and instructor assignments, handle access disputes and route reports | No automatic access to course conversations or another university’s records |
 
-For the pilot, a coordinator checks the roster and approves membership. A course link helps someone find a space and request access. Possession of a link alone grants no access. Instructors appoint TAs from verified university members. A TA appointment alone does not establish student enrollment in that section.
+For the pilot, a coordinator checks the roster and approves membership. A course link helps someone find a space and request access. Possession of a link alone grants no access. Instructors appoint verified university students as TAs for specific sections. Students use the same account for their own courses and their TA duties. Assisting with a section is separate from enrolling in it.
 
 ## What the pilot includes
 
@@ -58,7 +58,7 @@ For the pilot, a coordinator checks the roster and approves membership. A course
 | Situation | Proposed outcome |
 | --- | --- |
 | Student drops a course | Remove access to its history, search results, files, saved links and reminders. Keep other courses unchanged. |
-| TA appointment ends | Revoke staff actions immediately. Retain student access only if separately enrolled. |
+| TA appointment ends | Remove TA permissions immediately. The student keeps access to all courses where they are enrolled. |
 | Term ends | Make the space read-only for a university-approved period for remaining authorized members. Decide the archive and deletion periods before launch. |
 | Student transfers from A to B | Verify B independently under the same account. B starts with its own roster and empty saved list. A controls when its access ends. No messages, files, contacts or roles move automatically. |
 | Student attends A and B concurrently | Allow explicit switching. Keep search, calendars, people discovery and notifications scoped and clearly labeled by university. |
